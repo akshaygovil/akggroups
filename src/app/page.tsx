@@ -1,5 +1,3 @@
-import Image from "next/image";
-
 const services = [
     {
         title: "Active Directory Forest Migration",
@@ -126,7 +124,7 @@ export default function Home() {
                         <a href="#contact">Contact</a>
                     </nav>
 
-                    <a className="headerAction" href="mailto:amitsoft7@gmail.com">
+                    <a className="headerAction" href="mailto:info@akggroups.com.au">
                         Book a consult
                     </a>
                 </div>
@@ -147,7 +145,7 @@ export default function Home() {
                             </p>
 
                             <div className="actions">
-                                <a className="button primary" href="mailto:amitsoft7@gmail.com">
+                                <a className="button primary" href="mailto:info@akggroups.com.au">
                                     Start your migration plan
                                 </a>
                                 <a className="button secondary" href="#process">
@@ -330,15 +328,6 @@ export default function Home() {
                 <section id="contact" className="section finalSection">
                     <div className="container finalCard">
                         <div className="finalCardGrid">
-                            <figure className="contactPortrait">
-                                <Image
-                                    src="/potrait.jpg"
-                                    alt="Directory Migration consultant portrait"
-                                    fill
-                                    sizes="(max-width: 760px) 240px, 280px"
-                                    className="contactPortraitImage"
-                                />
-                            </figure>
 
                             <div className="finalCardContent">
                                 <p className="sectionLabel light">Start with clarity</p>
@@ -349,8 +338,8 @@ export default function Home() {
                                 </p>
 
                                 <div className="actions">
-                                    <a className="button lightButton" href="mailto:amitsoft7@gmail.com">
-                                        amitsoft7@gmail.com
+                                    <a className="button lightButton" href="mailto:info@akggroups.com.au">
+                                        info@akggroups.com.au
                                     </a>
                                     <a className="button outlineLight" href="tel:+10000000000">
                                         +61 428 783 404
